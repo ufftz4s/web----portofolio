@@ -49,7 +49,7 @@ function Projects() {
               isBlog={false}
               title="Fitaja"
               description="A Gym Management System application built with Laravel (PHP), designed to manage daily gym operations such as member data and scheduling. It utilizes Vite.js for frontend asset bundling (CSS/JS), ensuring fast loading performance and an efficient interface for administrators."
-              ghLink="https://github.com/soumyajit4419/Editor.io" 
+              ghLink="https://github.com/ufftz4s/FitAja-app.git" 
             />
           </Col>
 
