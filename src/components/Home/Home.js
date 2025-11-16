@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import homeLogo from "../../Assets/home-main.svg";
+import homeLogo from "../../Assets/NOBG.png";
 import Home2 from "./Home2";
 import Type from "./Type";
 import {
@@ -31,6 +31,15 @@ function Home() {
 
               <div style={{ padding: 50, textAlign: "left" }}>
                 <Type />
+                {/* --- INI ADALAH PARAGRAF BARU --- */}
+                <p className="home-description-text" style={{ paddingTop: '20px' }}>
+                  A digital architect who designs the blueprints for complex systems. 
+                  She doesn't just lay bricks (code), but designs the entire 
+                  foundation, supporting structures, and infrastructure (databases, APIs) 
+                  to ensure the structure is robust, secure, and scalable enough 
+                  to accommodate thousands of users.
+                </p>
+                {/* ---------------------------------- */}
               </div>
             </Col>
 

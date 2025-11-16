@@ -1,18 +1,16 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
-import Particle from "../Particle";
-import leaf from "../../Assets/Projects/leaf.png";
+import leaf from "../../Assets/Projects/leaf.png"; // <-- Ini gambar untuk SereniTrack
 import emotion from "../../Assets/Projects/emotion.png";
-import editor from "../../Assets/Projects/codeEditor.png";
-import chatify from "../../Assets/Projects/chatify.png";
-import suicide from "../../Assets/Projects/suicide.png";
-import bitsOfCode from "../../Assets/Projects/blog.png";
+import editor from "../../Assets/Projects/codeEditor.png"; 
+import chatify from "../../Assets/Projects/chatify.png"; 
+import suicide from "../../Assets/Projects/suicide.png"; 
+import bitsOfCode from "../../Assets/Projects/blog.png"; 
 
 function Projects() {
   return (
     <Container fluid className="project-section">
-      <Particle />
       <Container>
         <h1 className="project-heading">
           My Recent <strong className="purple">Works </strong>
@@ -21,70 +19,71 @@ function Projects() {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+          
+          {/* Proyek 1: RESTful API */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={chatify}
+              imgPath={chatify} 
               isBlog={false}
-              title="Chatify"
-              description="Personal Chat Room or Workspace to share resources and hangout with friends build with react.js, Material-UI, and Firebase. Have features which allows user for realtime messaging, image sharing as well as supports reactions on messages."
-              ghLink="https://github.com/soumyajit4419/Chatify"
-              demoLink="https://chatify-49.web.app/"
+              title="RESTful API"
+              description="Developed and deployed a RESTful API using Node.js and the Hapi framework, managing deployment on Amazon EC2 (AWS) via SSH. I implemented automated functional (CRUD) testing with Postman to complete the final Bookshelf API project."
+              ghLink="https://github.com/ufftz4s/RESTful-API-sederhana" 
             />
           </Col>
 
+          {/* Proyek 2: CkraDana */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={bitsOfCode}
+              imgPath={bitsOfCode} 
               isBlog={false}
-              title="Bits-0f-C0de"
-              description="My personal blog page build with Next.js and Tailwind Css which takes the content from makdown files and renders it using Next.js. Supports dark mode and easy to write blogs using markdown."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              title="CkraDana"
+              description="A comprehensive Financial Management and Education app powered by a robust Laravel (PHP) backend. Responsible for developing the core RESTful API that serves as the backbone, managing all essential features and data transactions for the application."
+              ghLink="https://github.com/ufftz4s/CkraDana-Financial-Management-and-Education-app.git" 
             />
           </Col>
 
+          {/* Proyek 3: Fitaja */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={editor}
+              imgPath={editor} 
               isBlog={false}
-              title="Editor.io"
-              description="Online code and markdown editor build with react.js. Online Editor which supports html, css, and js code with instant view of website. Online markdown editor for building README file which supports GFM, Custom Html tags with toolbar and instant preview.Both the editor supports auto save of work using Local Storage"
-              ghLink="https://github.com/soumyajit4419/Editor.io"
-              demoLink="https://editor.soumya-jit.tech/"              
+              title="Fitaja"
+              description="A Gym Management System application built with Laravel (PHP), designed to manage daily gym operations such as member data and scheduling. It utilizes Vite.js for frontend asset bundling (CSS/JS), ensuring fast loading performance and an efficient interface for administrators."
+              ghLink="https://github.com/soumyajit4419/Editor.io" 
             />
           </Col>
 
+          {/* --- KARTU INI TELAH DIUBAH --- */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={leaf}
+              imgPath={leaf} 
               isBlog={false}
-              title="Plant AI"
-              description="Used the plant disease dataset from Kaggle and trained a image classifer model using 'PyTorch' framework using CNN and Transfer Learning with 38 classes of various plant leaves. The model was successfully able to detect diseased and healthy leaves of 14 unique plants. I was able to achieve an accuracy of 98% by using Resnet34 pretrained model."
-              ghLink="https://github.com/soumyajit4419/Plant_AI"
-              demoLink="https://plant49-ai.herokuapp.com/"
+              title="SereniTrack"
+              description="SereniTrack is an innovative, AI-based web application designed to help detect symptoms of depression. It is focused on serving the academic community, providing an early detection tool to promote mental health awareness in the educational environment."
+              ghLink="https://github.com/ufftz4s/serenitrack-app.git" // <-- Anda mungkin ingin mengganti link GitHub ini
+              // demoLink telah dihapus
             />
           </Col>
 
+          {/* Proyek 5: CareerNes */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={suicide}
+              imgPath={suicide} 
               isBlog={false}
-              title="Ai For Social Good"
-              description="Using 'Natural Launguage Processing' for the detection of suicide-related posts and user's suicide ideation in cyberspace  and thus helping in sucide prevention."
-              ghLink="https://github.com/soumyajit4419/AI_For_Social_Good"
-              // demoLink="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley" <--------Please include a demo link here
+              title="CareerNes"
+              description="Kickstart your digital career with CareerNes! We're a one-stop platform connecting you with a variety of online courses and training to enhance your skills."
+              figmaLink="https://www.figma.com/design/Rpmq2mrdLQM7PKoFHR84kK/UNNES-CARIER-CENTER?node-id=0-1&t=MRi3LKX1lvxnVbkM-1" 
             />
           </Col>
 
+          {/* Proyek 6: Face Recognition */}
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={emotion}
               isBlog={false}
-              title="Face Recognition and Emotion Detection"
-              description="Trained a CNN classifier using 'FER-2013 dataset' with Keras and tensorflow backened. The classifier sucessfully predicted the various types of emotions of human. And the highest accuracy obtained with the model was 60.1%.
-              Then used Open-CV to detect the face in an image and then pass the face to the classifer to predict the emotion of a person."
-              ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
-              // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
+              title="Alumni Aplication"
+              description="platform built using PHP and MySQL, designed to be a bridge between the university and its graduates. This application provides a centralized portal for alumni to manage their professional data, search for career opportunities."
+              ghLink="https://github.com/ufftz4s/Alumni-Cs-app.git"
             />
           </Col>
         </Row>
