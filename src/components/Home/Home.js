@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import homeLogo from "../../Assets/NOBG.png";
+import homeLogo from "../../Assets/NOBG.png"; // Pastikan gambar sudah benar
 import Home2 from "./Home2";
 import Type from "./Type";
 import {
@@ -12,8 +12,7 @@ import { FaLinkedinIn } from "react-icons/fa";
 function Home() {
   return (
     <section>
-      <Container fluid className="home-section" id="home" style={{ backgroundColor: '#1e1d1d' }}> {/* Pastikan Home Section gelap */}
-        {/* Hapus Particle jika belum */}
+      <Container fluid className="home-section" id="home" style={{ backgroundColor: '#1e1d1d' }}>
         <Container className="home-content">
           <Row>
             <Col md={7} className="home-header">
@@ -31,10 +30,10 @@ function Home() {
 
               <div style={{ padding: 50, textAlign: "left" }}>
                 <Type />
-                {/* --- INI ADALAH PARAGRAF BARU --- */}
+                {/* --- TEKS DESKRIPSI (SUDAH DIPERBAIKI: "He") --- */}
                 <p className="home-description-text" style={{ paddingTop: '20px' }}>
                   A digital architect who designs the blueprints for complex systems. 
-                  She doesn't just lay bricks (code), but designs the entire 
+                  He doesn't just lay bricks (code), but designs the entire 
                   foundation, supporting structures, and infrastructure (databases, APIs) 
                   to ensure the structure is robust, secure, and scalable enough 
                   to accommodate thousands of users.
@@ -48,17 +47,20 @@ function Home() {
                 src={homeLogo}
                 alt="home pic"
                 className="img-fluid"
-                style={{ maxHeight: "450px" }}
+                style={{ 
+                  maxHeight: "450px", 
+                  maxWidth: "450px", 
+                  borderRadius: "50%", 
+                  objectFit: "cover" 
+                }}
               />
             </Col>
           </Row>
         </Container>
       </Container>
       
-      {/* Home2 (About Section) seharusnya sudah diperbaiki di style.css, tapi kita pastikan */}
       <Home2 />
 
-      {/* Bagian ini adalah yang muncul putih di screenshot terakhir */}
       <Container fluid style={{ backgroundColor: '#1e1d1d' }}> 
         <Row style={{ paddingTop: "50px", paddingBottom: "80px" }}>
           <Col md={12} className="home-about-social">
